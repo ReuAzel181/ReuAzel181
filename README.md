@@ -10,6 +10,6 @@
 - <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="20px" /> Exploring: **AI innovations and creative coding.**
 - <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" alt="Handshake" width="20px" /> Ask Me About: **Tech hobbies, and design concepts.**
   
-- 📧 Contact Me: **reuazel@gmail.com**
+- 📧 Contact Me: **reuazel@gmail**
   
 - <img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="20px" /> Fun Fact: **A curious mind with a love for arts, poetry, and music.**
